@@ -1,4 +1,4 @@
-🚀 Building. Learning. Debugging. Repeating.
+ Building. Learning. Debugging. Repeating.
 
 💻 I'm a Computer Science undergraduate at **Delhi Technological University (DTU)** passionate about **Software Engineering**, **Problem Solving**, and **Full-Stack Development**.
 
