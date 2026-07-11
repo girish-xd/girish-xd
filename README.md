@@ -1,9 +1,10 @@
-- 👋 Hi, I’m @girish jain
-- 👀 I’m interested in Coding,TECH and  Games..
-- 🌱 I’m currently at DTU CSE'27...
-- 💞️ I’m looking to collaborate on Internships and coding camps....
-- 📫 How to reach me @shinobiop on instagram and @GIRISH JAIN on linkedin...
-- 😄 Pronouns: .he/him..
+🚀 Building. Learning. Debugging. Repeating.
+
+💻 I'm a Computer Science undergraduate at **Delhi Technological University (DTU)** passionate about **Software Engineering**, **Problem Solving**, and **Full-Stack Development**.
+
+🧠 I enjoy solving **Data Structures & Algorithms** problems in **C++**, building scalable applications with the **MERN Stack**, and continuously improving my engineering skills.
+
+🎯 Currently focused on **DSA**, **Backend Development**, **System Design fundamentals**, and preparing for **Software Development Engineer (SDE)** opportunities.
 
 <!---
 girish-xd/girish-xd is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
